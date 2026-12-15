@@ -14,7 +14,7 @@ The SVG source files were pulled from the community-maintained repackaging at
 (`packages/core/svgs/`), pinned at commit:
 
 ```
-750ab81d2c31164463d168bdfd52e8a7632deeaf
+ef81ebfb60018e862b0f985ba2611317b9b371fc
 ```
 
 That repository's own code (the parser/normalization logic this package's
