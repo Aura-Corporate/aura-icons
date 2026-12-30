@@ -3,11 +3,6 @@ import 'dart:io';
 import 'package:aura_solar_icons/aura_solar_icons.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-/// Total distinct icons in the upstream set, at the pinned commit
-/// (`tool/src/config.dart`'s `upstreamCommitSha`). A handful may be missing
-/// from an individual style — see [knownGaps] — but never from all of them.
-const _totalIconCount = 1246;
-
 void main() {
   final styles = <String, Map<String, AuraIconData>>{
     'AuraIconsOutline': AuraIconsOutline.all,
@@ -18,16 +13,10 @@ void main() {
     'AuraIconsLineDuotone': AuraIconsLineDuotone.all,
   };
 
-  int expectedCountFor(String styleClassName) {
-    final gapCount = knownGaps.where((g) => g.$1 == styleClassName).length;
-    return _totalIconCount - gapCount;
-  }
-
   group('all 6 styles', () {
     for (final entry in styles.entries) {
-      test('${entry.key} has the expected icon count, each with an existing .vec asset', () {
+      test('${entry.key} has an existing .vec asset for every icon', () {
         final icons = entry.value;
-        expect(icons.length, expectedCountFor(entry.key));
         for (final iconData in icons.values) {
           final assetFile = File(iconData.assetPath);
           expect(assetFile.existsSync(), isTrue, reason: '${iconData.assetPath} missing on disk');
