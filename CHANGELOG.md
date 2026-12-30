@@ -13,6 +13,17 @@
   runtime, so the stroke-to-fill conversion that existed only to produce
   font glyphs is no longer needed. The pipeline is now pure Dart.
 
+## [2.0.0](https://github.com/Aura-Corporate/aura-icons/compare/v1.1.0...v2.0.0) (2026-12-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* upstream solar-icons bump ([#9](https://github.com/Aura-Corporate/aura-icons/issues/9)) renames and removes icons (e.g. *-cross -> *-x, *-add -> *-plus, *-remove -> *-x/*-minus).
+
+### Features
+
+* bump upstream solar-icons to 87014b8a ([c6243e9](https://github.com/Aura-Corporate/aura-icons/commit/c6243e98efe030cb7309bccbce08b6d6c8749e1b))
+
 ## [1.1.0](https://github.com/Aura-Corporate/aura-icons/compare/v1.0.1...v1.1.0) (2026-08-03)
 
 
