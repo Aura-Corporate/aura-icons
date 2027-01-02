@@ -10,7 +10,7 @@ const upstreamRepo = 'solar-icons';
 
 /// Pinned commit SHA. Bump this to refresh from upstream. Update the same
 /// value in THIRD_PARTY_NOTICES.md when changing it.
-const upstreamCommitSha = '87014b8af605efda08ea202863fbd8b75e3b759f';
+const upstreamCommitSha = '0c3c4a1b30f90eb4f768f067f9d020abc7ca7bb2';
 
 /// Path inside the upstream repo tarball that holds the raw SVG source.
 const upstreamSvgsPath = 'packages/core/svgs';
