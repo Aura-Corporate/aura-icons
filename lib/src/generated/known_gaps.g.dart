@@ -1,6 +1,6 @@
 // GENERATED FILE — DO NOT EDIT BY HAND.
 //
-// Source: saoudi-h/solar-icons @ 87014b8af605efda08ea202863fbd8b75e3b759f
+// Source: saoudi-h/solar-icons @ 0c3c4a1b30f90eb4f768f067f9d020abc7ca7bb2
 // Regenerate: `cd tool && dart pub get && dart run generate_icons.dart`
 //
 // ignore_for_file: type=lint
